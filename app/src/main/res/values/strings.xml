@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">One UI Volume</string>
+    <string name="service_desc">Dipakai untuk menampilkan panel volume gaya One UI di atas layar, mendeteksi tombol volume fisik, dan geseran dari tepi layar.</string>
+</resources>
